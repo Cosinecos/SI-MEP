@@ -1,0 +1,9 @@
+method: SI-MEP
+k: 3
+lambda_gain: 1.0
+gamma_stability: 0.1
+scorer: lexical
+notes:
+  - Use scorer=lexical for offline smoke tests.
+  - Use scorer=hf with a local causal LM for real option-ID likelihood evaluation.
+  - Use scorer=openai-sampling for black-box probability estimation with R samples.

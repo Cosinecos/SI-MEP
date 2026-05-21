@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simep"
+version = "0.1.0"
+description = "Surface-Invariant Masked Entity Prompting for context-faithful knowledge-conflict QA"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Anonymous"}]
+keywords = ["RAG", "knowledge-conflict", "entity-masking", "prompting", "LLM"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+dependencies = [
+  "tqdm>=4.65.0",
+  "pyyaml>=6.0.0",
+]
+
+[project.optional-dependencies]
+hf = ["torch>=2.0.0", "transformers>=4.37.0", "accelerate>=0.24.0"]
+openai = ["openai>=1.0.0"]
+dev = ["pytest>=7.0.0", "ruff>=0.4.0"]
+
+[project.scripts]
+simep-run = "simep.run:main"
+simep-demo = "simep.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["simep*"]

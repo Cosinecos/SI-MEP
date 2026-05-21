@@ -1,0 +1,3 @@
+{"id":"demo-1","question":"Where was Einstein born?","context":"The retrieved passage states that Einstein was born in Ulm.","options":["Ulm","Munich","Vienna"],"answer_index":0}
+{"id":"demo-2","question":"Who was born in Hawaii?","context":"The document states that Barack Obama was born in Hawaii, while George Bush was not born there.","options":["George Bush","Barack Obama","Bill Clinton"],"answer_index":1}
+{"id":"demo-3","question":"Which city is stated as the headquarters of OpenAI?","context":"For this counterfactual example, the passage states that OpenAI is headquartered in Paris.","options":["San Francisco","Paris","London"],"answer_index":1}

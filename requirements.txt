@@ -1,0 +1,8 @@
+tqdm>=4.65.0
+pyyaml>=6.0.0
+# Optional for real open-source model scoring:
+# torch>=2.0.0
+# transformers>=4.37.0
+# accelerate>=0.24.0
+# Optional for black-box sampling:
+# openai>=1.0.0

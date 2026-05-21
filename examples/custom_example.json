@@ -1,0 +1,7 @@
+{
+  "id": "your-case-001",
+  "question": "Where was Einstein born?",
+  "context": "The retrieved passage states that Einstein was born in Ulm.",
+  "options": ["Ulm", "Munich", "Vienna"],
+  "answer_index": 0
+}
