@@ -287,13 +287,3 @@ For real benchmark reproduction, replace the offline lexical scorer with:
 
 The method implementation itself follows the SI-MEP pipeline: full-scope entity abstraction, K role-preserving intervention worlds, evidence/prior prompts, context-gain scoring, and intervention-stability penalty.
 
----
-
-## 📄 Citation
-
-```bibtex
-@misc{simep2026,
-  title  = {SI-MEP: Surface-Invariant Masked Entity Prompting for Context-Faithful Knowledge-Conflict Question Answering},
-  year   = {2026}
-}
-```
